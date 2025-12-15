@@ -1,0 +1,1 @@
+EthLog logs = web3.ethGetLogs(filter).send();
